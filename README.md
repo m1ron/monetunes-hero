@@ -2,6 +2,8 @@
 
 A recreation of the hero on [monetunes.com](https://www.monetunes.com): the header with its navigation and the first screen (headline, artist search, society hub diagram and the logo strip), built with React, TypeScript, Tailwind CSS v4 and Framer Motion on Vite.
 
+**Live:** https://monetunes-hero-gamma.vercel.app
+
 ## Run
 
 ```bash
@@ -11,7 +13,7 @@ npm run build     # type-check + production build to dist/
 npm run lint      # oxlint
 ```
 
-Deploys to Vercel as a static Vite app with no configuration needed (build `npm run build`, output `dist`).
+Deploys to Vercel as a static Vite app: every push to `main` goes to production. `vercel.json` only adds a one-year immutable cache for the hashed files in `/assets/`.
 
 ## Structure
 
